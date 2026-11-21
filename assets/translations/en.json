@@ -1,0 +1,85 @@
+{
+  "app": {
+    "name": "ella",
+    "tagline": "scent of life"
+  },
+  "onboarding": {
+    "skip": "Skip",
+    "next": "Next",
+    "done": "Done",
+    "first": {
+      "title": "Fresh flowers",
+      "text": "Browse roses, tulips, orchids and more, picked fresh every day."
+    },
+    "second": {
+      "title": "See the details",
+      "text": "Tap any bouquet to see its picture, price and description."
+    },
+    "third": {
+      "title": "Get started",
+      "text": "Log in or create an account to begin."
+    }
+  },
+  "login": {
+    "title": "Welcome back",
+    "subtitle": "Log in to continue",
+    "email": "Email",
+    "password": "Password",
+    "forgot": "Forgot password?",
+    "button": "Login",
+    "no_account": "Don't have an account?",
+    "sign_up": "Sign up"
+  },
+  "signup": {
+    "title": "Create account",
+    "subtitle": "Sign up to get started",
+    "name": "Full name",
+    "email": "Email",
+    "password": "Password",
+    "confirm": "Confirm password",
+    "button": "Create account",
+    "have_account": "Already have an account?",
+    "login": "Log in"
+  },
+  "home": {
+    "title": "Our flowers"
+  },
+  "settings": {
+    "title": "Settings",
+    "dark_mode": "Dark mode",
+    "language": "Language"
+  },
+  "product": {
+    "description": "Description"
+  },
+  "products": {
+    "rose": {
+      "name": "Red roses",
+      "description": "A dozen fresh red roses, wrapped and ready to gift."
+    },
+    "tulip": {
+      "name": "Tulips",
+      "description": "Soft spring tulips in mixed colors."
+    },
+    "orchid": {
+      "name": "Orchid",
+      "description": "An elegant potted orchid that lasts for weeks."
+    },
+    "sunflower": {
+      "name": "Sunflowers",
+      "description": "Bright sunflowers to light up any room."
+    },
+    "lily": {
+      "name": "White lilies",
+      "description": "Fragrant white lilies with a fresh scent."
+    },
+    "bouquet": {
+      "name": "Mixed bouquet",
+      "description": "A hand-made bouquet of the season's best flowers."
+    }
+  },
+    "common": {
+    "currency": "LYD",
+    "price_per_flower": "{} LYD per flower"
+  }
+}
